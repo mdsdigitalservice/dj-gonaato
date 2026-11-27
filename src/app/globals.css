@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #07070a;
+  --color-coal: #0e0e13;
+  --color-line: #ffffff1a;
+  --color-paper: #f6f4ef;
+  --color-mute: #a9a8b3;
+  --color-ember: #ff5b36;
+  --color-ember-soft: #ff8a6d;
+  --color-violet: #6b3cff;
+}
+
+@theme inline {
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --font-display: var(--font-archivo), system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; color-scheme: dark; }
+body { background: var(--color-ink); color: var(--color-paper); overflow-x: clip; }
+section[id] { scroll-margin-top: 5rem; }
+::selection { background: var(--color-ember); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-ember-soft); outline-offset: 3px; }
+
+@utility display {
+  font-family: var(--font-display);
+  font-stretch: 112%;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+@utility container-x {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) { padding-inline: 2.5rem; }
+}
+@utility btn {
+  display: inline-flex;
+  min-height: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  border-radius: 999px;
+  padding: 0.75rem 1.6rem;
+  font-size: 0.9rem;
+  font-weight: 800;
+  transition: background-color 0.25s, border-color 0.25s, color 0.25s;
+}
+@utility btn-primary {
+  background: var(--color-ember);
+  color: var(--color-ink);
+  &:hover { background: var(--color-ember-soft); }
+}
+@utility btn-ghost {
+  border: 1px solid #ffffff40;
+  &:hover { border-color: var(--color-paper); background: #ffffff0d; }
+}
+
+.rise { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(1.5rem); } to { opacity: 1; transform: none; } }
+.carousel { scrollbar-width: none; }
+.carousel::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
