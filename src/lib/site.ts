@@ -27,7 +27,9 @@ export const site = {
   email: "gonaato@gmail.com",
   instagram: "https://www.instagram.com/djgonaatooficial/",
   youtube: "https://www.youtube.com/@DjGonaatooficial",
-  youtubeVideoId: "diQqOVLWi2c",
+  youtubeVideoId: "72y3KW4qsrA",
+  /** Fundo visual da capa (canal MoodLoop Visuals), sem som. */
+  heroVideoId: "diQqOVLWi2c",
 };
 
 export const nav = [

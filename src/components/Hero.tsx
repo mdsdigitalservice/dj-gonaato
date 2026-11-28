@@ -1,12 +1,15 @@
 import { ArrowDown, ArrowUpRight, MapPin, Play } from "lucide-react";
 import Image from "next/image";
 import { site, whatsappUrl } from "@/lib/site";
+import { HeroVideo } from "./HeroVideo";
 import { PartyLights } from "./PartyLights";
 
 export function Hero() {
   return (
     <section id="topo" className="relative isolate flex min-h-svh flex-col overflow-hidden">
+      {/* As luzes ficam por baixo, como reserva enquanto o vídeo não toca. */}
       <PartyLights />
+      <HeroVideo />
       {/* Escurece só o fundo, atrás do texto. Fica abaixo da foto para não apagá-la. */}
       <div aria-hidden className="absolute inset-0 -z-20 bg-gradient-to-t from-ink/70 from-10% via-ink/55 via-45% to-transparent lg:bg-gradient-to-r lg:from-ink/90 lg:from-25% lg:via-ink/55 lg:via-50%" />
       <div className="rise absolute inset-x-0 top-16 -z-10 h-[min(100vw,58svh)] [mask-image:linear-gradient(to_bottom,black_65%,transparent)] lg:[mask-image:none] lg:inset-y-0 lg:left-auto lg:right-0 lg:top-20 lg:h-auto lg:w-[48%] xl:w-[54%]">
