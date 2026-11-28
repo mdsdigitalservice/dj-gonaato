@@ -1,8 +1,8 @@
 "use client";
-import { Send } from "lucide-react";
 import Link from "next/link";
 import type { FormEvent } from "react";
 import { eventTypes, whatsappUrl } from "@/lib/site";
+import { WhatsAppIcon } from "./WhatsAppIcon";
 
 const field = "mt-2 block w-full min-w-0 rounded-xl border border-white/15 bg-ink px-4 py-3.5 text-base text-paper placeholder:text-paper/35 focus:border-neon focus:outline-none focus-visible:outline-2";
 const label = "text-xs font-extrabold uppercase tracking-widest text-mute";
@@ -54,7 +54,7 @@ export function QuoteForm() {
       <label className={`${label} sm:col-span-2`}>Mensagem <span className="font-semibold normal-case tracking-normal">(opcional)</span>
         <textarea name="mensagem" rows={4} maxLength={800} placeholder="Conte um pouco sobre o evento" className={field} />
       </label>
-      <button type="submit" className="btn btn-primary sm:col-span-2">Enviar pelo WhatsApp <Send size={17} aria-hidden /></button>
+      <button type="submit" className="btn btn-primary sm:col-span-2"><WhatsAppIcon size={19} /> Enviar pelo WhatsApp</button>
       <p className="text-xs leading-relaxed text-mute sm:col-span-2">
         Ao enviar, o WhatsApp abre com a mensagem pronta. Os dados não são armazenados neste site. Veja a <Link href="/politica-de-privacidade" className="underline underline-offset-2 hover:text-paper">Política de privacidade</Link>.
       </p>

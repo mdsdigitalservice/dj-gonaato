@@ -1,11 +1,12 @@
-import { AtSign, Mail, MapPin, MessageCircle, Phone, SquarePlay } from "lucide-react";
+import { AtSign, Mail, MapPin, Phone, SquarePlay } from "lucide-react";
 import { site, whatsappUrl } from "@/lib/site";
 import { QuoteForm } from "./QuoteForm";
 import { SectionHeading } from "./SectionHeading";
+import { WhatsAppIcon } from "./WhatsAppIcon";
 
 const contacts = [
   { icon: Phone, label: "Telefone", value: site.phone, href: site.phoneHref },
-  { icon: MessageCircle, label: "WhatsApp", value: "Conversar agora", href: whatsappUrl() },
+  { icon: WhatsAppIcon, label: "WhatsApp", value: "Conversar agora", href: whatsappUrl() },
   { icon: Mail, label: "E-mail", value: site.email, href: `mailto:${site.email}` },
   { icon: AtSign, label: "Instagram", value: "@djgonaatooficial", href: site.instagram },
   { icon: SquarePlay, label: "YouTube", value: "@DjGonaatooficial", href: site.youtube },
@@ -24,7 +25,7 @@ export function Contact() {
             {contacts.map(({ icon: Icon, label, value, href }) => {
               const content = (
                 <>
-                  <Icon size={20} aria-hidden className="shrink-0 text-neon-soft" />
+                  <Icon size={20} aria-hidden className={`shrink-0 ${Icon === WhatsAppIcon ? "text-[#25d366]" : "text-neon-soft"}`} />
                   <span><span className="block text-xs font-bold uppercase tracking-widest text-mute">{label}</span><span className="block break-all font-bold">{value}</span></span>
                 </>
               );

@@ -1,11 +1,12 @@
-import { AtSign, MessageCircle, SquarePlay } from "lucide-react";
+import { AtSign, SquarePlay } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { nav, site, whatsappUrl } from "@/lib/site";
+import { WhatsAppIcon } from "./WhatsAppIcon";
 
 export function Footer() {
   const social = [
-    { icon: MessageCircle, label: "WhatsApp", href: whatsappUrl() },
+    { icon: WhatsAppIcon, label: "WhatsApp", href: whatsappUrl() },
     { icon: AtSign, label: "Instagram", href: site.instagram },
     { icon: SquarePlay, label: "YouTube", href: site.youtube },
   ];
@@ -45,8 +46,8 @@ export function Footer() {
 export function WhatsAppFloat() {
   return (
     <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" aria-label="Falar com o DJ Gonaato no WhatsApp"
-      className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-5 z-40 grid size-14 place-items-center rounded-full bg-[#25d366] text-ink shadow-lg shadow-black/50 transition-transform hover:scale-105">
-      <MessageCircle size={26} aria-hidden />
+      className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-5 z-40 grid size-14 place-items-center rounded-full bg-[#25d366] text-white shadow-lg shadow-black/50 transition-transform hover:scale-105">
+      <WhatsAppIcon size={30} />
     </a>
   );
 }
