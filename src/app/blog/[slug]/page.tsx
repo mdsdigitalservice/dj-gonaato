@@ -44,7 +44,7 @@ export default async function PostPage({ params }: Props) {
       <article className="container-x pb-20 pt-32 md:pt-40">
         <div className="mx-auto max-w-4xl">
           <Link href="/blog" className="inline-flex items-center gap-2 text-sm font-bold text-mute hover:text-paper"><ArrowLeft size={16} aria-hidden /> Voltar ao blog</Link>
-          <p className="mt-8 text-xs font-bold uppercase tracking-widest text-ember-soft">
+          <p className="mt-8 text-xs font-bold uppercase tracking-widest text-neon-soft">
             <time dateTime={post.date}>{formatDate(post.date)}</time> · {readingMinutes(post.body)} min de leitura
           </p>
           <h1 className="display mt-4 text-[clamp(1.9rem,5vw,3.5rem)] !leading-[1.05]">{post.title}</h1>

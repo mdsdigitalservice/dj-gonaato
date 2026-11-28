@@ -22,7 +22,7 @@ export function Hero() {
       </div>
 
       <div className="container-x flex flex-1 flex-col justify-end pb-10 pt-28 lg:justify-center lg:pb-24">
-        <p className="rise flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.2em] text-ember-soft">
+        <p className="rise flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.2em] text-neon-soft">
           <MapPin size={15} aria-hidden /> {site.area}
         </p>
         <h1 className="display rise mt-5 max-w-3xl lg:max-w-[33rem] xl:max-w-[44rem] text-[clamp(2.5rem,7vw,5.75rem)] lg:text-[clamp(3.25rem,5.4vw,5.5rem)] [animation-delay:80ms]">

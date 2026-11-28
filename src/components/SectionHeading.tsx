@@ -1,7 +1,7 @@
 export function Eyebrow({ children }: { children: React.ReactNode }) {
   return (
-    <p className="flex items-center gap-3 text-xs font-extrabold uppercase tracking-[0.28em] text-ember-soft">
-      <span aria-hidden className="h-px w-10 bg-ember" />
+    <p className="flex items-center gap-3 text-xs font-extrabold uppercase tracking-[0.28em] text-neon-soft">
+      <span aria-hidden className="h-px w-10 bg-neon" />
       {children}
     </p>
   );

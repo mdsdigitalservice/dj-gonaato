@@ -20,20 +20,20 @@ export function Footer() {
         </div>
         <nav aria-label="Rodapé">
           <ul className="grid gap-3 text-sm font-semibold">
-            {nav.map((item) => <li key={item.href}><Link href={item.href} className="hover:text-ember-soft">{item.label}</Link></li>)}
-            <li><Link href="/politica-de-privacidade" className="hover:text-ember-soft">Política de privacidade</Link></li>
+            {nav.map((item) => <li key={item.href}><Link href={item.href} className="hover:text-neon-soft">{item.label}</Link></li>)}
+            <li><Link href="/politica-de-privacidade" className="hover:text-neon-soft">Política de privacidade</Link></li>
           </ul>
         </nav>
         <div className="text-sm">
           <ul className="flex gap-3">
             {social.map(({ icon: Icon, label, href }) => (
               <li key={label}>
-                <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="grid size-12 place-items-center rounded-full border border-white/25 hover:border-ember hover:text-ember-soft"><Icon size={19} /></a>
+                <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="grid size-12 place-items-center rounded-full border border-white/25 hover:border-neon hover:text-neon-soft"><Icon size={19} /></a>
               </li>
             ))}
           </ul>
-          <p className="mt-6"><a href={site.phoneHref} className="hover:text-ember-soft">{site.phone}</a></p>
-          <p className="mt-2"><a href={`mailto:${site.email}`} className="hover:text-ember-soft">{site.email}</a></p>
+          <p className="mt-6"><a href={site.phoneHref} className="hover:text-neon-soft">{site.phone}</a></p>
+          <p className="mt-2"><a href={`mailto:${site.email}`} className="hover:text-neon-soft">{site.email}</a></p>
           <p className="mt-2 text-mute">{site.location}</p>
         </div>
       </div>

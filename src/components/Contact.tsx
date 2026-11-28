@@ -24,14 +24,14 @@ export function Contact() {
             {contacts.map(({ icon: Icon, label, value, href }) => {
               const content = (
                 <>
-                  <Icon size={20} aria-hidden className="shrink-0 text-ember-soft" />
+                  <Icon size={20} aria-hidden className="shrink-0 text-neon-soft" />
                   <span><span className="block text-xs font-bold uppercase tracking-widest text-mute">{label}</span><span className="block break-all font-bold">{value}</span></span>
                 </>
               );
               return (
                 <li key={label} className="border-t border-line">
                   {href ? (
-                    <a href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="flex items-center gap-4 py-4 transition-colors hover:text-ember-soft">{content}</a>
+                    <a href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="flex items-center gap-4 py-4 transition-colors hover:text-neon-soft">{content}</a>
                   ) : (
                     <div className="flex items-center gap-4 py-4">{content}</div>
                   )}

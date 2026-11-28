@@ -7,7 +7,7 @@ import { VideoPlayer } from "./VideoPlayer";
 export function Music() {
   return (
     <section id="musicas" aria-labelledby="musicas-titulo" className="relative overflow-hidden border-y border-line bg-coal py-24 md:py-32">
-      <div aria-hidden className="absolute inset-0 bg-[radial-gradient(50%_60%_at_80%_0%,#ff5b3626,transparent_70%)]" />
+      <div aria-hidden className="absolute inset-0 bg-[radial-gradient(50%_60%_at_80%_0%,#00d1ff1f,transparent_70%)]" />
       <div className="container-x relative grid items-center gap-12 lg:grid-cols-12">
         <Reveal className="lg:col-span-5">
           <SectionHeading id="musicas-titulo" eyebrow="YouTube" title="Ouça minhas músicas" />

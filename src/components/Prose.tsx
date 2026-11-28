@@ -12,7 +12,7 @@ export function Prose({ source }: { source: string }) {
     const items = list;
     list = [];
     blocks.push(
-      <ul key={`ul-${blocks.length}`} className="my-5 list-disc space-y-2 pl-6 marker:text-ember">
+      <ul key={`ul-${blocks.length}`} className="my-5 list-disc space-y-2 pl-6 marker:text-neon">
         {items.map((item, i) => <li key={i}>{inline(item)}</li>)}
       </ul>,
     );

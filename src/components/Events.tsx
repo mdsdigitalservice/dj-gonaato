@@ -37,10 +37,10 @@ export function Events() {
                 tabIndex={active === i ? 0 : -1}
                 onClick={() => setActive(i)}
                 className={`rounded-xl border p-4 text-left transition-colors lg:flex lg:items-baseline lg:gap-6 lg:rounded-none lg:border-0 lg:border-t lg:px-0 lg:py-7 ${
-                  active === i ? "border-ember text-paper" : "border-line text-paper/45 hover:text-paper"
+                  active === i ? "border-neon text-paper" : "border-line text-paper/45 hover:text-paper"
                 }`}
               >
-                <span className={`block text-xs font-extrabold tracking-widest ${active === i ? "text-ember-soft" : ""}`}>0{i + 1} /</span>
+                <span className={`block text-xs font-extrabold tracking-widest ${active === i ? "text-neon-soft" : ""}`}>0{i + 1} /</span>
                 <span className="display mt-1 block text-lg lg:text-4xl">{event.short}</span>
               </button>
             ))}
@@ -55,7 +55,7 @@ export function Events() {
                   </div>
                   <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-coal from-20% via-coal/60 via-45% to-transparent" />
                   <div className="relative p-6 md:p-10">
-                    <p className="text-xs font-extrabold uppercase tracking-[0.28em] text-ember-soft">0{i + 1} / {event.short}</p>
+                    <p className="text-xs font-extrabold uppercase tracking-[0.28em] text-neon-soft">0{i + 1} / {event.short}</p>
                     <h3 className="display mt-3 text-3xl md:text-5xl">{event.title}</h3>
                     <p className="mt-4 max-w-lg leading-relaxed text-paper/85 md:text-lg">{event.description}</p>
                     <a href={whatsappUrl(`Olá, Dj Gonaato! Preciso de um orçamento para: ${event.formValue}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-primary mt-6">

@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { FormEvent } from "react";
 import { eventTypes, whatsappUrl } from "@/lib/site";
 
-const field = "mt-2 block w-full min-w-0 rounded-xl border border-white/15 bg-ink px-4 py-3.5 text-base text-paper placeholder:text-paper/35 focus:border-ember focus:outline-none focus-visible:outline-2";
+const field = "mt-2 block w-full min-w-0 rounded-xl border border-white/15 bg-ink px-4 py-3.5 text-base text-paper placeholder:text-paper/35 focus:border-neon focus:outline-none focus-visible:outline-2";
 const label = "text-xs font-extrabold uppercase tracking-widest text-mute";
 
 export function QuoteForm() {

@@ -6,8 +6,8 @@
   --color-line: #ffffff1a;
   --color-paper: #f6f4ef;
   --color-mute: #a9a8b3;
-  --color-ember: #ff5b36;
-  --color-ember-soft: #ff8a6d;
+  --color-neon: #00d1ff;
+  --color-neon-soft: #6ee4ff;
   --color-violet: #6b3cff;
 }
 
@@ -19,8 +19,8 @@
 html { scroll-behavior: smooth; color-scheme: dark; }
 body { background: var(--color-ink); color: var(--color-paper); overflow-x: clip; }
 section[id] { scroll-margin-top: 5rem; }
-::selection { background: var(--color-ember); color: var(--color-ink); }
-:focus-visible { outline: 2px solid var(--color-ember-soft); outline-offset: 3px; }
+::selection { background: var(--color-neon); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-neon-soft); outline-offset: 3px; }
 
 @utility display {
   font-family: var(--font-display);
@@ -50,9 +50,10 @@ section[id] { scroll-margin-top: 5rem; }
   transition: background-color 0.25s, border-color 0.25s, color 0.25s;
 }
 @utility btn-primary {
-  background: var(--color-ember);
+  background: var(--color-neon);
   color: var(--color-ink);
-  &:hover { background: var(--color-ember-soft); }
+  box-shadow: 0 0 22px -4px #00d1ffa6;
+  &:hover { background: var(--color-neon-soft); }
 }
 @utility btn-ghost {
   border: 1px solid #ffffff40;

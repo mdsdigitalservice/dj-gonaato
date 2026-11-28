@@ -71,7 +71,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="pt-BR" className={`${archivo.variable} ${manrope.variable} antialiased`} data-scroll-behavior="smooth">
       <body className="font-sans">
         <noscript><style>{`[data-reveal]{opacity:1!important;transform:none!important}`}</style></noscript>
-        <a href="#conteudo" className="sr-only z-[60] rounded-full bg-ember px-4 py-2 font-bold text-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Ir para o conteúdo</a>
+        <a href="#conteudo" className="sr-only z-[60] rounded-full bg-neon px-4 py-2 font-bold text-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Ir para o conteúdo</a>
         <MotionProvider>
           <Header />
           <main id="conteudo">{children}</main>

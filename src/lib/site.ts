@@ -27,7 +27,7 @@ export const site = {
   email: "gonaato@gmail.com",
   instagram: "https://www.instagram.com/djgonaatooficial/",
   youtube: "https://www.youtube.com/@DjGonaatooficial",
-  youtubeVideoId: "72y3KW4qsrA",
+  youtubeVideoId: "diQqOVLWi2c",
 };
 
 export const nav = [
