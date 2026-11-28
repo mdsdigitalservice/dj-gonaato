@@ -1,3 +1,5 @@
+import { blogEnabled } from "./features";
+
 const WHATSAPP_NUMBER = "5566992117403";
 
 export function whatsappUrl(text = "Olá, Dj Gonaato! Preciso de um orçamento para um Evento!") {
@@ -33,7 +35,7 @@ export const nav = [
   { href: "/#galeria", label: "Galeria" },
   { href: "/#eventos", label: "Tipos de festas" },
   { href: "/#musicas", label: "Músicas" },
-  { href: "/blog", label: "Blog" },
+  ...(blogEnabled ? [{ href: "/blog", label: "Blog" }] : []),
   { href: "/#contato", label: "Contato" },
 ];
 

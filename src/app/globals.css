@@ -64,6 +64,23 @@ section[id] { scroll-margin-top: 5rem; }
 .carousel { scrollbar-width: none; }
 .carousel::-webkit-scrollbar { display: none; }
 
+/* Luzes de festa da capa. Só transform e opacity são animados. */
+.party { background: radial-gradient(70% 60% at 72% 34%, #6b3cff73, transparent 72%), var(--color-ink); }
+.party[data-paused] * { animation-play-state: paused !important; }
+.party-glow { position: absolute; width: 70vmax; height: 70vmax; border-radius: 50%; background: radial-gradient(closest-side, #6b3cff80, transparent); animation: party-glow 7s ease-in-out infinite alternate; }
+.party-glow-a { top: -30vmax; right: -20vmax; }
+.party-glow-b { bottom: -42vmax; left: -28vmax; opacity: 0.6; animation-delay: -3.5s; }
+.party-beam { position: absolute; top: -8%; width: 26vmax; height: 105%; margin-left: -13vmax; transform-origin: 50% 0; transform: rotate(var(--from)); clip-path: polygon(48% 0, 52% 0, 100% 100%, 0 100%); background: linear-gradient(to bottom, #b7a0ffcc, #6b3cff55 45%, transparent 92%); filter: blur(10px); mix-blend-mode: screen; opacity: 0.5; animation: party-sweep ease-in-out infinite alternate; }
+.party-dot { position: absolute; bottom: -2%; border-radius: 50%; background: #b7a0ff; box-shadow: 0 0 14px 4px #6b3cffb3; opacity: 0; animation: party-float linear infinite; }
+.party-bar { transform-origin: bottom; border-radius: 3px 3px 0 0; background: linear-gradient(to top, #6b3cff, #b7a0ff00); animation: party-eq ease-in-out infinite; }
+.party-crowd { animation: party-bounce 0.94s ease-in-out infinite; }
+.party-crowd-front { animation-delay: -0.47s; }
+@keyframes party-sweep { from { transform: rotate(var(--from)); opacity: 0.35; } 50% { opacity: 0.7; } to { transform: rotate(var(--to)); opacity: 0.35; } }
+@keyframes party-glow { from { transform: scale(0.85); } to { transform: scale(1.12); } }
+@keyframes party-float { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 0.8; } 100% { transform: translateY(-90svh); opacity: 0; } }
+@keyframes party-eq { 0%, 100% { transform: scaleY(0.25); } 50% { transform: scaleY(1); } }
+@keyframes party-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

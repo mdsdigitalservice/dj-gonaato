@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { blogEnabled } from "./src/lib/features";
 
 // URLs antigas dos artigos no WordPress (na raiz do domínio) -> /blog/[slug]
 const oldPosts = [
@@ -7,7 +8,16 @@ const oldPosts = [
 ];
 
 const nextConfig: NextConfig = {
+  images: { qualities: [75, 90] },
   async redirects() {
+    if (!blogEnabled) {
+      // Temporários (307): o blog pode voltar.
+      return ["/blog", "/blog/:path*", ...oldPosts.map((slug) => `/${slug}`)].map((source) => ({
+        source,
+        destination: "/",
+        permanent: false,
+      }));
+    }
     return oldPosts.map((slug) => ({
       source: `/${slug}`,
       destination: `/blog/${slug}`,

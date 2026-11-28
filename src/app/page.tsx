@@ -7,6 +7,7 @@ import { Gallery } from "@/components/Gallery";
 import { Hero } from "@/components/Hero";
 import { Music } from "@/components/Music";
 import { Testimonials } from "@/components/Testimonials";
+import { blogEnabled } from "@/lib/features";
 import { openGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -24,7 +25,7 @@ export default function Home() {
       <Events />
       <Music />
       <Testimonials />
-      <BlogPreview />
+      {blogEnabled && <BlogPreview />}
       <Contact />
     </>
   );

@@ -24,4 +24,8 @@ npm run lint && npm run build
 O endereço usado em canonical, sitemap e JSON-LD vem do domínio de produção da Vercel.
 Para fixar outro, defina `NEXT_PUBLIC_SITE_URL` (ex.: `https://djgonaato.com`) e publique novamente.
 
-As URLs antigas dos artigos redirecionam para `/blog/[slug]` (`next.config.ts`).
+## Blog
+
+O blog está desativado, mas o conteúdo continua no projeto. Para reativar, mude `blogEnabled` para `true` em
+`src/lib/features.ts` e publique. Enquanto estiver desativado, `/blog` e as URLs antigas dos artigos redirecionam
+para a home; com ele ativo, as URLs antigas redirecionam para `/blog/[slug]`.
