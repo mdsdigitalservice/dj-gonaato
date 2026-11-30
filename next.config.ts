@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { blogEnabled } from "./src/lib/features";
+import { blogEnabled, siteDisabled } from "./src/lib/features";
 
 // URLs antigas dos artigos no WordPress (na raiz do domínio) -> /blog/[slug]
 const oldPosts = [
@@ -10,6 +10,8 @@ const oldPosts = [
 const nextConfig: NextConfig = {
   images: { qualities: [75, 90] },
   async redirects() {
+    // Com o site desativado, nada redireciona: o proxy responde 404 direto.
+    if (siteDisabled) return [];
     if (!blogEnabled) {
       // Temporários (307): o blog pode voltar.
       return ["/blog", "/blog/:path*", ...oldPosts.map((slug) => `/${slug}`)].map((source) => ({

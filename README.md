@@ -2,6 +2,10 @@
 
 Site do DJ Gonaato (Sorriso - MT), migrado do WordPress para Next.js (App Router), TypeScript e Tailwind CSS.
 
+## Site desativado
+
+Hoje todos os endereços respondem **404**. Para reativar, mude `siteDisabled` para `false` em `src/lib/features.ts` e faça push na `main`.
+
 ## Rodar
 
 ```bash
